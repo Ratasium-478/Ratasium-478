@@ -1,6 +1,6 @@
 # Ratasium-478 (Rt) — Exotic Tauonic Anion
 
-An original theoretical-speculative concept (hard sci-fi / loose theory) describing a hypothetical superheavy tauonic anion **Ratasium-478** situated at the theoretical boundary of the 8th period of the periodic table.
+An original theoretical-speculative concept (hard sci-fi / loose theory) describing a hypothetical superheavy tauonic anion **Ratasium-478** ($\text{Rt}^-(\tau)$) situated at the theoretical boundary of the 8th period of the periodic table.
 
 ---
 
@@ -27,26 +27,33 @@ An original theoretical-speculative concept (hard sci-fi / loose theory) describ
 
 ## 3. Nuclear & Quantum Formulas
 
-* **Mass Number ($A$):**
-  $$A = Z + N = 171 + 307 = 478$$
+**Mass Number ($A$):**
 
-* **Neutron-to-Proton Ratio ($N/Z$):**
-  $$\frac{N}{Z} = \frac{307}{171} \approx 1.80$$
+$$A = Z + N = 171 + 307 = 478$$
 
-* **Net Electric Charge ($Q$):**
-  $$Q = Z \cdot (+1) + n_{e^-} \cdot (-1) + n_{\tau^-} \cdot (-1) = 171 - 171 - 1 = -1$$
+**Neutron-to-Proton Ratio ($N/Z$):**
 
-* **Effective Nuclear Charge ($Z_{\text{eff}}$):**
-  $$Z_{\text{eff}} = Z - 1 = 171 - 1 = 170$$
+$$\frac{N}{Z} = \frac{307}{171} \approx 1.80$$
 
-* **Intranuclear Tauon Orbital Radius ($r_{\tau}$):**
-  $$r_{\tau} = \frac{a_0}{Z} \cdot \frac{m_e}{m_{\tau}} \approx \frac{5.29 \times 10^{-11}\text{ m}}{171 \cdot 3477} \approx 8.9 \times 10^{-17}\text{ m} \quad (0.089\text{ fm})$$
+**Net Electric Charge ($Q$):**
 
-* **Vacuum Stability Condition ($\alpha \approx 1/137.036$):**
-  $$Z_{\text{eff}} \cdot \alpha < \sqrt{3} \quad \Rightarrow \quad 170 \cdot \frac{1}{137.036} \approx 1.24 < 1.732$$
+$$Q = Z \cdot (+1) + n_{e^-} \cdot (-1) + n_{\tau^-} \cdot (-1) = 171 - 171 - 1 = -1$$
 
-* **Alpha Decay Channel:**
-  $$^{478}_{171}\text{Rt}^-(\tau) \longrightarrow \, ^{474}_{169}\text{Ush}^-(\tau) + \, ^{4}_{2}\text{He}^{2+}$$
+**Effective Nuclear Charge ($Z_{\text{eff}}$):**
+
+$$Z_{\text{eff}} = Z - 1 = 171 - 1 = 170$$
+
+**Intranuclear Tauon Orbital Radius ($r_{\tau}$):**
+
+$$r_{\tau} = \frac{a_0}{Z} \cdot \frac{m_e}{m_{\tau}} \approx \frac{5.29 \times 10^{-11}\text{ m}}{171 \cdot 3477} \approx 8.9 \times 10^{-17}\text{ m} \quad (0.089\text{ fm})$$
+
+**Vacuum Stability Condition ($\alpha \approx 1/137.036$):**
+
+$$Z_{\text{eff}} \cdot \alpha < \sqrt{3} \quad \Rightarrow \quad 170 \cdot \frac{1}{137.036} \approx 1.24 < 1.732$$
+
+**Alpha Decay Channel:**
+
+$${}^{478}_{171}\text{Rt}^-(\tau) \longrightarrow {}^{474}_{169}\text{Ush}^{3-}(\tau) + {}^{4}_{2}\text{He}^{2+}$$
 
 ---
 
@@ -54,17 +61,21 @@ An original theoretical-speculative concept (hard sci-fi / loose theory) describ
 
 Chemically, the $[\text{Rt}\tau]^-$ anion behaves as a monovalent superheavy halide (analogous to $\text{F}^-$ or $\text{At}^-$):
 
-* **Tauonic Ratasohydric Acid:**
-  $$\text{H}[\text{Rt}\tau]$$
+**Tauonic Ratasohydric Acid:**
 
-* **Alkali Metal Salt (Cesium Tauonic Rataside):**
-  $$\text{Cs}^+ + [\text{Rt}\tau]^- \longrightarrow \text{Cs}[\text{Rt}\tau]$$
+$$\text{H}[\text{Rt}\tau]$$
 
-* **Alkaline Earth Metal Salt (Barium Tauonic Rataside):**
-  $$\text{Ba}^{2+} + 2[\text{Rt}\tau]^- \longrightarrow \text{Ba}[\text{Rt}\tau]_2$$
+**Alkali Metal Salt (Cesium Tauonic Rataside):**
 
-* **Diatomic Molecule Formation:**
-  $$2[\text{Rt}\tau]^- \longrightarrow (\text{Rt}\tau)_2 + 2e^-$$
+$$\text{Cs}^+ + [\text{Rt}\tau]^- \longrightarrow \text{Cs}[\text{Rt}\tau]$$
+
+**Alkaline Earth Metal Salt (Barium Tauonic Rataside):**
+
+$$\text{Ba}^{2+} + 2[\text{Rt}\tau]^- \longrightarrow \text{Ba}[\text{Rt}\tau]_2$$
+
+**Diatomic Molecule Formation:**
+
+$$2[\text{Rt}\tau]^- \longrightarrow (\text{Rt}\tau)_2 + 2e^-$$
 
 ---
 
@@ -75,6 +86,8 @@ Chemically, the $[\text{Rt}\tau]^-$ anion behaves as a monovalent superheavy hal
 
 ---
 *Disclaimer: This repository presents an original theoretical-speculative concept (hard sci-fi / speculative physics) grounded in established nuclear and quantum electrodynamic formulas.*
+
+
 
 
 
