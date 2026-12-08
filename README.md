@@ -1,16 +1,15 @@
-## Hi there 👋
+# Ratasium-478 (Rt) — Exotic Tauonic Anion
 
-<!--
-**Ratasium-478/Ratasium-478** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+An original theoretical-speculative concept (hard sci-fi / loose theory) describing a hypothetical superheavy tauonic anion **Ratasium-478** ($\text{Rt}^-(\tau)$).
 
-Here are some ideas to get you started:
+## Subatomic Composition
+* **Protons ($Z$):** 171
+* **Neutrons ($N$):** 307
+* **Electrons ($e^-$):** 171
+* **Exotic particles:** 1 intranuclear negative tauon ($\tau^-$)
+* **Mass number ($A$):** 478 u
+* **Net charge ($Q$):** $-1$
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Documentation
+Full specification sheet and physical-chemical formulas are available in the attached PDF file: `ratasium_478_specification_en.pdf`.
+
