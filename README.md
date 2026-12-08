@@ -1,6 +1,6 @@
 # Ratasium-478 (Rt) — Exotic Tauonic Anion
 
-An original theoretical-speculative concept (hard sci-fi / loose theory) describing a hypothetical superheavy tauonic anion **Ratasium-478** ($\text{Rt}^-(\tau)$) situated at the theoretical boundary of the 8th period of the periodic table.
+An original theoretical-speculative concept (hard sci-fi / loose theory) describing a hypothetical superheavy tauonic anion **Ratasium-478** situated at the theoretical boundary of the 8th period of the periodic table.
 
 ---
 
